@@ -1392,3 +1392,12 @@ body {
 .editorial-grid .work-thumb.cover-poulette { --cover-accent: #e59a19; }
 .editorial-grid .work-thumb.cover-mario { --cover-accent: #ed5638; }
 .editorial-grid .work-thumb.cover-batman { --cover-accent: #7658d6; }
+
+
+/* COVER ACCENTS — stronger, less transparent color */
+.editorial-grid .cover-editorial::before {
+  opacity: .72;
+}
+.editorial-grid .work-card:hover .cover-editorial::before {
+  opacity: .86;
+}
