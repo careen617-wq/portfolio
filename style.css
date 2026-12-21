@@ -887,3 +887,66 @@ body {
   .score-grid { grid-template-columns: 1fr; }
   .more-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Interactive audio case study */
+.game-audio-page .ga-hero { position: relative; overflow: hidden; padding: calc(var(--nav-h) + 56px) 0 72px; background: var(--bg-alt); min-height: 690px; }
+.ga-back { display: inline-block; color: var(--text-dim); font-size: .62rem; font-weight: 800; letter-spacing: .12em; margin-bottom: 54px; }
+.ga-back:hover { color: var(--accent); }
+.ga-kicker { display: flex; justify-content: space-between; gap: 20px; color: var(--accent); font-size: .62rem; font-weight: 800; letter-spacing: .13em; max-width: 690px; }
+.ga-hero h1 { position: relative; z-index: 2; font-size: clamp(3.8rem, 8.5vw, 8rem); line-height: .83; letter-spacing: -.09em; font-weight: 900; margin: 28px 0; max-width: 780px; }
+.ga-hero h1 em { color: var(--accent); font-style: normal; }
+.ga-hero h1 span { color: var(--accent-2); }
+.ga-lede { position: relative; z-index: 2; max-width: 480px; color: var(--text-dim); font-size: .92rem; line-height: 1.9; }
+.ga-hero-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 28px; position: relative; z-index: 2; }
+.ga-hero-meta span { border: 1px solid var(--border); padding: 6px 10px; font-size: .62rem; font-weight: 700; }
+.ga-hero-art { position: absolute; right: 6%; top: 23%; width: min(39vw, 500px); aspect-ratio: 1; background: var(--accent); color: white; display: grid; place-items: center; overflow: hidden; }
+.ga-art-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.2) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.2) 1px, transparent 1px); background-size: 28px 28px; opacity: .5; }
+.ga-art-ring { position: absolute; width: 74%; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; box-shadow: 0 0 0 28px rgba(255,255,255,.06), 0 0 0 56px rgba(255,255,255,.05); }
+.ga-art-wave { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0 13px, rgba(197,237,98,.8) 13px 15px, transparent 15px 26px); clip-path: polygon(0 45%,5% 40%,10% 56%,15% 28%,20% 63%,25% 35%,30% 50%,35% 20%,40% 65%,45% 30%,50% 55%,55% 24%,60% 72%,65% 34%,70% 58%,75% 28%,80% 60%,85% 35%,90% 54%,95% 40%,100% 50%,100% 55%,95% 60%,90% 66%,85% 65%,80% 75%,75% 70%,70% 80%,65% 68%,60% 85%,55% 72%,50% 75%,45% 70%,40% 82%,35% 65%,30% 75%,25% 60%,20% 82%,15% 56%,10% 75%,5% 58%,0 60%); opacity: .8; }
+.ga-hero-art b { position: relative; z-index: 2; font-size: clamp(2.4rem, 5vw, 4.7rem); line-height: .8; letter-spacing: -.09em; text-align: center; }
+.ga-hero-art b span { color: var(--accent-2); }
+.ga-hero-art small { position: absolute; bottom: 16px; left: 18px; font-size: .55rem; letter-spacing: .13em; font-weight: 800; }
+.ga-overview, .ga-systems, .ga-architecture, .ga-reflection { padding: clamp(78px, 10vw, 130px) 0; }
+.ga-overview-grid, .ga-reflection-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 70px; }
+.ga-overview h2, .ga-reflection h2 { font-size: clamp(2.6rem, 5.5vw, 5.2rem); line-height: .95; letter-spacing: -.075em; margin: 0 0 24px; }
+.ga-overview h2 em, .ga-reflection h2 em { color: var(--accent); font-style: normal; }
+.ga-overview-grid > div > p, .ga-reflection-grid > div > p { max-width: 650px; color: var(--text-dim); font-size: .9rem; line-height: 2; }
+.ga-systems { background: #171b19; color: var(--bg); }
+.ga-section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; margin-bottom: 50px; }
+.ga-section-head h2, .ga-architecture h2 { font-size: clamp(3rem, 6vw, 5.8rem); line-height: .9; letter-spacing: -.08em; margin: 16px 0 0; }
+.ga-system-list { border-top: 1px solid rgba(255,255,255,.25); }
+.ga-system-list article { display: grid; grid-template-columns: 70px 1fr; gap: 24px; padding: 28px 0; border-bottom: 1px solid rgba(255,255,255,.25); }
+.ga-system-list article > span { color: var(--accent-2); font-size: .7rem; font-weight: 800; }
+.ga-system-list h3 { font-size: clamp(1.3rem, 2.5vw, 2.1rem); letter-spacing: -.04em; margin: 0 0 9px; }
+.ga-system-list p { max-width: 760px; color: rgba(242,240,233,.68); font-size: .86rem; line-height: 1.9; margin: 0 0 10px; }
+.ga-system-list p b { color: var(--accent-2); }
+.ga-system-list small { color: var(--accent-2); font-size: .62rem; letter-spacing: .07em; font-weight: 700; }
+.ga-architecture { background: var(--bg-alt); }
+.ga-flow { display: grid; grid-template-columns: 1fr 30px 1fr 30px 1fr; align-items: center; gap: 14px; margin-top: 52px; }
+.ga-flow > div { min-height: 170px; border-top: 2px solid var(--accent); padding: 16px 0; }
+.ga-flow > div span { display: block; color: var(--accent); font-size: .6rem; font-weight: 800; letter-spacing: .1em; margin-bottom: 22px; }
+.ga-flow > div b { font-size: 1.6rem; letter-spacing: -.05em; }
+.ga-flow > div p { color: var(--text-dim); font-size: .75rem; line-height: 1.7; }
+.ga-flow > i { color: var(--accent); font-size: 1.2rem; font-style: normal; text-align: center; }
+.ga-note { color: var(--text-dim); border-left: 2px solid var(--accent-2); padding-left: 14px; font-size: .75rem; margin-top: 20px; }
+.ga-reflection { background: var(--bg); }
+.ga-contact-link { display: inline-block; color: var(--text); border-bottom: 1px solid var(--accent); padding-bottom: 6px; margin-top: 20px; font-size: .7rem; font-weight: 800; letter-spacing: .1em; }
+.ga-contact-link:hover { color: var(--accent); }
+@media (max-width: 900px) {
+  .ga-hero-art { opacity: .2; right: -10%; width: 52vw; }
+}
+@media (max-width: 700px) {
+  .game-audio-page .ga-hero { min-height: 0; padding-bottom: 60px; }
+  .ga-back { margin-bottom: 40px; }
+  .ga-kicker { font-size: .52rem; }
+  .ga-hero h1 { font-size: clamp(3.5rem, 17vw, 6rem); }
+  .ga-hero-art { width: 66vw; right: -25%; top: 28%; opacity: .12; }
+  .ga-overview-grid, .ga-reflection-grid { grid-template-columns: 1fr; gap: 26px; }
+  .ga-section-head { display: block; }
+  .ga-system-list article { grid-template-columns: 36px 1fr; gap: 12px; }
+  .ga-flow { grid-template-columns: 1fr; gap: 0; }
+  .ga-flow > div { min-height: 0; padding: 20px 0; }
+  .ga-flow > div span { margin-bottom: 8px; }
+  .ga-flow > i { transform: rotate(90deg); text-align: left; }
+}
