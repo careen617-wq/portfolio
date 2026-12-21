@@ -3,297 +3,167 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>任馨芸 Xinyun Ren · 影视配乐 & 声音设计</title>
+  <meta name="theme-color" content="#f2f0e9" />
+  <meta name="description" content="Xinyun Ren — Audio Generalist / Game Audio, Sound Design, Composition." />
+  <title>Xinyun Ren — Audio Generalist</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <!-- 顶部导航 -->
+<body class="home-page">
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#hero" class="logo">任馨芸<span class="dot">.</span></a>
+      <a href="#hero" class="logo">XR<span class="logo-mark">/</span></a>
       <nav class="nav-links" id="navLinks">
-        <a href="#about">关于</a>
-        <a href="#works">作品</a>
-        <a href="#journey">经历</a>
-        <a href="#skills">技能</a>
-        <a href="#contact" class="btn btn-primary btn-small">联系我</a>
+        <a href="#works">作品 SELECTED WORK</a>
+        <a href="#capabilities">能力 CAPABILITIES</a>
+        <a href="#about">关于 ABOUT</a>
+        <a href="#contact" class="nav-contact">联系 CONTACT ↗</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="菜单">
+      <button class="hamburger" id="hamburger" aria-label="打开菜单">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero" id="hero">
-    <div class="hero-bg"></div>
-    <div class="container hero-inner">
-      <p class="hero-greeting reveal">🎬 你好，我是任馨芸</p>
-      <h1 class="hero-title reveal">Xinyun Ren<span class="gradient-text">.</span></h1>
-      <p class="hero-ename reveal">任馨芸 · 影视配乐 & 声音设计</p>
-      <h2 class="hero-sub reveal">
-        <span id="typewriter"></span><span class="cursor">|</span>
-      </h2>
-      <p class="hero-desc reveal">
-        爱丁堡大学音乐硕士在读，专注影视配乐与声音设计。<br class="mobile-br" />
-        用管弦乐的温度与电子声场的想象力，为画面写出能被「听见」的情绪。
-      </p>
-      <div class="hero-actions reveal">
-        <a href="#works" class="btn btn-primary">观看我的作品 ↓</a>
-        
-      </div>
-      <div class="hero-stats reveal">
-        <div><strong>No.2</strong><span>擂闪配乐大赛</span></div>
-        <div><strong>3+</strong><span>核心作曲/声音作品</span></div>
-        <div><strong>2</strong><span>行业实习经历</span></div>
-      </div>
-    </div>
-    <div class="waveform" id="waveform" aria-hidden="true"></div>
-  </section>
-
-  <!-- 关于 -->
-  <section class="section" id="about">
-    <div class="container">
-      <p class="section-tag reveal">About</p>
-      <h2 class="section-title reveal">关于我</h2>
-      <div class="about-grid">
-        <div class="about-visual reveal">
-          <div class="avatar-ring">
-            <img class="avatar" src="images/xinyun.jpg" alt="任馨芸 Xinyun Ren" />
-          </div>
-          <div class="float-card float-card-1">🎬 影视配乐</div>
-          <div class="float-card float-card-2">🎛️ 声音设计</div>
-          <div class="float-card float-card-3">🤖 AI 音乐探索</div>
-        </div>
-        <div class="about-text reveal">
-          <p>
-            我是<strong>任馨芸</strong>，一位正在路上的<strong>影视配乐作曲 & 声音设计师</strong>。
-            本科毕业于南京师范大学音乐学，现为英国爱丁堡大学
-            <strong>MMus Composition</strong> 硕士在读，主攻影视配乐、管弦乐写作、
-            电子音乐及声音制作方向。
-          </p>
-          <p>
-            从《彷徨之刃》选段的 Hybrid Orchestral 配乐，到逐帧设计的 Foley 拟音，
-            再到 AI 生成音乐的探索与二次创作——我喜欢在「传统作曲功底」与
-            「新兴声音技术」之间寻找交集，让每一段声音都精确服务于叙事。
-          </p>
-          <ul class="about-list">
-            <li>✦ 独立完成作曲 → 配器 → MIDI Mock-up → 混音全流程</li>
-            <li>✦ 擂闪配乐大赛第二名（2025）</li>
-            <li>✦ IELTS 6.5（Speaking 7.5），可全英文工作沟通</li>
-          </ul>
-          <div class="edu-cards">
-            <div class="edu-card">
-              <span class="edu-year">2025 – 2027</span>
-              <strong>爱丁堡大学 University of Edinburgh</strong>
-              <p>MMus Composition 音乐硕士</p>
-            </div>
-            <div class="edu-card">
-              <span class="edu-year">2019 – 2023</span>
-              <strong>南京师范大学</strong>
-              <p>音乐学 本科 · 影视配乐 / 管弦乐 / 电子音乐方向</p>
+  <main>
+    <section class="hero editorial-hero" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> AUDIO GENERALIST · GAME AUDIO / SOUND / MUSIC</p>
+          <h1 class="hero-title">Sound is<br /><em>part of</em><br />the game<span class="hero-period">.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-desc">我是任馨芸 Xinyun Ren。以声音设计、音乐创作与音频技术实现，构建有反馈、有情绪、有空间感的游戏声音体验。</p>
+            <div class="hero-actions">
+              <a href="#works" class="btn btn-primary">探索作品 <span>↘</span></a>
+              <a href="#about" class="text-link">认识我 ↗</a>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 作品 -->
-  <section class="section section-alt" id="works">
-    <div class="container">
-      <p class="section-tag reveal">Selected Works</p>
-      <h2 class="section-title reveal">精选作品</h2>
-      <p class="works-note reveal">🎬 点击卡片进入作品页，页面内可直接播放（当前媒体文件为占位示例）</p>
-
-      <div class="works-grid">
-        <a class="work-card reveal" href="works/panghuang.html">
-          <div class="work-thumb">
-            <video src="video/panghuang-zhiren.mp4" poster="images/poster-panghuang.jpg" muted preload="none" playsinline></video>
-            <span class="thumb-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="award-badge-inline">🏆 擂闪配乐大赛 · 第二名</span>
+        <div class="hero-visual" aria-label="抽象音频波形视觉">
+          <div class="visual-topline"><span>FIELD NOTES / 001</span><span>LISTEN · DESIGN · IMPLEMENT</span></div>
+          <div class="visual-core">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="visual-cross cross-one"></div>
+            <div class="visual-cross cross-two"></div>
+            <div class="visual-center">SOUND<br /><span>IN</span><br />MOTION</div>
+            <div class="waveform" id="waveform" aria-hidden="true"></div>
           </div>
-          <div class="work-body">
-            <div class="project-tags"><span>Film Scoring</span><span>Hybrid Orchestral</span><span>Electronic</span></div>
-            <h3>彷徨之刃 · Film Scoring</h3>
-            <span class="card-more">进入作品页 →</span>
-          </div>
-        </a>
-
-        <a class="work-card reveal" href="works/hand-in-hand.html">
-          <div class="work-thumb">
-            <video src="video/hand-in-hand.mp4" poster="images/poster-hand-in-hand.jpg" muted preload="none" playsinline></video>
-            <span class="thumb-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-          <div class="work-body">
-            <div class="project-tags"><span>Film Scoring</span><span>Foley</span><span>4 人团队 · 10 周</span></div>
-            <h3>Hand in Hand</h3>
-            <span class="card-more">进入作品页 →</span>
-          </div>
-        </a>
-
-        <a class="work-card reveal" href="works/rose.html">
-          <div class="work-thumb">
-            <img src="images/rose-cover.jpg" alt="Pilgrimage of the Celestial Rose" />
-            <span class="thumb-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-          <div class="work-body">
-            <div class="project-tags"><span>国风游戏纯音乐</span><span>声音设计</span><span>作曲配器</span></div>
-            <h3>Pilgrimage of the Celestial Rose</h3>
-            <span class="card-more">进入作品页 →</span>
-          </div>
-        </a>
-
-        <a class="work-card reveal" href="works/poulette.html">
-          <div class="work-thumb">
-            <video src="video/poulettes-chair.mp4" poster="images/poster-poulette.jpg" muted preload="none" playsinline></video>
-            <span class="thumb-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-          <div class="work-body">
-            <div class="project-tags"><span>动画配乐</span><span>治愈系</span></div>
-            <h3>Poulette's Chair</h3>
-            <span class="card-more">进入作品页 →</span>
-          </div>
-        </a>
-
-        <a class="work-card reveal" href="works/mario-trailer.html">
-          <div class="work-thumb">
-            <video src="video/mario-trailer.mp4" poster="images/poster-mario.jpg" muted preload="none" playsinline></video>
-            <span class="thumb-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-          <div class="work-body">
-            <div class="project-tags"><span>Trailer Scoring</span><span>游戏预告片</span></div>
-            <h3>Mario Trailer</h3>
-            <span class="card-more">进入作品页 →</span>
-          </div>
-        </a>
-
-        <a class="work-card reveal" href="works/batman-trailer.html">
-          <div class="work-thumb">
-            <video src="video/batman-trailer.mp4" poster="images/poster-batman.jpg" muted preload="none" playsinline></video>
-            <span class="thumb-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-          <div class="work-body">
-            <div class="project-tags"><span>Trailer Scoring</span><span>电影预告片</span></div>
-            <h3>Batman Trailer</h3>
-            <span class="card-more">进入作品页 →</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 经历 -->
-  <section class="section" id="journey">
-    <div class="container">
-      <p class="section-tag reveal">Journey</p>
-      <h2 class="section-title reveal">成长轨迹</h2>
-      <div class="timeline">
-        <div class="t-item reveal">
-          <span class="t-time">2026.10 – 至今</span>
-          <h3>猿力科技 · 音效实习生</h3>
-          <p>课程视频与互动小游戏音效制作；使用百代版权音乐库按内容风格选曲；参与配音监棚；使用火山、Suno 探索 AI 生成音乐辅助素材制作。</p>
-        </div>
-        <div class="t-item reveal">
-          <span class="t-time">2025.09 – 2027.02</span>
-          <h3>英国爱丁堡大学 · MMus Composition</h3>
-          <p>影视配乐、管弦乐写作、电子音乐及声音制作方向，完成多项 Film Scoring 与声音设计实践。</p>
-        </div>
-        <div class="t-item reveal">
-          <span class="t-time">2023.02 – 2024.04</span>
-          <h3>北京小冰红棉科技 · 音乐分析实习生</h3>
-          <p>负责 AI 音乐数据分析（配器、音色、混音等）；参与行业调研、需求收集与产品迭代；每周数据复盘与内容优化。</p>
-        </div>
-        <div class="t-item reveal">
-          <span class="t-time">2019.09 – 2023.06</span>
-          <h3>南京师范大学 · 音乐学本科</h3>
-          <p>系统学习作曲与音乐理论，确立影视配乐与声音制作方向，IELTS 6.5（Speaking 7.5）。</p>
+          <div class="visual-bottomline"><span>Wwise × Unity</span><span>EST. 2026</span></div>
         </div>
       </div>
-    </div>
-  </section>
+      <div class="hero-index"><span>PORTFOLIO / 2026</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-  <!-- 技能 -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <p class="section-tag reveal">Skills</p>
-      <h2 class="section-title reveal">声音工具箱</h2>
-      <div class="skills-grid">
-        <div class="skill-col reveal">
-          <h3>🎼 音乐制作</h3>
-          <div class="skill"><div class="skill-head"><span>Logic Pro</span><span>95%</span></div><div class="bar"><i style="--w:95%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>Cubase</span><span>88%</span></div><div class="bar"><i style="--w:88%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>Sibelius · 乐谱制作</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>管弦乐配器 · MIDI Mock-up</span><span>90%</span></div><div class="bar"><i style="--w:90%"></i></div></div>
-        </div>
-        <div class="skill-col reveal">
-          <h3>🎛️ 声音设计</h3>
-          <div class="skill"><div class="skill-head"><span>Foley · Field Recording</span><span>88%</span></div><div class="bar"><i style="--w:88%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>Audio Editing（EQ / Pitch / Stretch）</span><span>90%</span></div><div class="bar"><i style="--w:90%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>Granular · Serum 合成</span><span>82%</span></div><div class="bar"><i style="--w:82%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>Reverb / Delay / Automation / Panning</span><span>90%</span></div><div class="bar"><i style="--w:90%"></i></div></div>
-        </div>
-        <div class="skill-col reveal">
-          <h3>🤖 AI 与跨界</h3>
-          <div class="skill"><div class="skill-head"><span>Suno · 火山 AI 音乐生成</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>AI 素材 + Logic 二次创作</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>AI 音乐数据分析</span><span>80%</span></div><div class="bar"><i style="--w:80%"></i></div></div>
-          <div class="skill"><div class="skill-head"><span>产品调研 · 需求规划</span><span>78%</span></div><div class="bar"><i style="--w:78%"></i></div></div>
-        </div>
+    <section class="intro-strip">
+      <div class="container intro-strip-inner">
+        <span>FROM FIRST IDEA</span><b>→</b><span>TO PLAYER FEEDBACK</span><b>→</b><span>TO THE WORLD OF SOUND</span>
       </div>
-      <div class="tools-row reveal">
-        <span class="tool">Hybrid Orchestral</span><span class="tool">Electronic</span><span class="tool">MIDI Programming</span>
-        <span class="tool">Sound Design</span><span class="tool">Film Mixing</span><span class="tool">Music Analysis</span>
-        <span class="tool">IELTS 6.5 · Speaking 7.5</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 玩家侧写 -->
-  <section class="section" id="games">
-    <div class="container">
-      <p class="section-tag reveal">Player Profile</p>
-      <h2 class="section-title reveal">玩家侧写 🎮</h2>
-      <p class="section-desc reveal">深度玩家视角，让我天然理解游戏节奏与反馈设计——这也是游戏音频灵感的来源。</p>
-      <div class="games-grid">
-        <div class="game-card reveal"><span class="g-icon">⛩️</span><h4>阴阳师</h4><p>1000+ 小时 · 满级<br />斗技八段</p></div>
-        <div class="game-card reveal"><span class="g-icon">👑</span><h4>王者荣耀</h4><p>13000+ 局 · 最高 150 星<br />巅峰赛 2100</p></div>
-        <div class="game-card reveal"><span class="g-icon">⚔️</span><h4>燕云十六声</h4><p>600+ 小时<br />110 级</p></div>
-        <div class="game-card reveal"><span class="g-icon">🎯</span><h4>无畏契约</h4><p>100+ 小时<br />战术射击爱好者</p></div>
-      </div>
-    </div>
-  </section>
+    <section class="section works-section" id="works">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-tag">01 / SELECTED WORK</p><h2 class="section-title">声音如何<br /><em>成为体验。</em></h2></div>
+          <p class="section-aside">从游戏音频系统到影视配乐与声音设计。每个项目，都是一次关于声音如何服务体验的探索。</p>
+        </div>
 
-  <!-- 联系 -->
-  <section class="section section-alt" id="contact">
-    <div class="container">
-      <p class="section-tag reveal">Contact</p>
-      <h2 class="section-title reveal">为你的画面写下声音</h2>
-      <p class="section-desc reveal">配乐、声音设计、游戏音频合作，欢迎随时联系。</p>
-      <div class="contact-grid">
-        <a class="contact-item reveal" href="mailto:careen617@gmail.com">
-          <span class="ci-icon">📮</span><div><strong>邮箱</strong><p>careen617@gmail.com</p></div>
+        <a class="featured-project" href="works/game-audio.html">
+          <div class="featured-art">
+            <div class="art-label">INTERACTIVE AUDIO STUDY <span>01—01</span></div>
+            <div class="art-grid"></div>
+            <div class="art-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="art-title">GAME<br />AUDIO<span>_</span></div>
+            <div class="art-footer"><span>Wwise 2024.1</span><span>Unity 6</span><span>PERSONAL IMPLEMENTATION</span></div>
+          </div>
+          <div class="featured-info">
+            <div class="project-kicker"><span>FEATURED CASE / 01</span><span class="status-label">INDEPENDENT PROJECT</span></div>
+            <h3>Interactive Audio<br />Implementation</h3>
+            <p>以 Wwise 与 Unity 搭建可交互的游戏音频原型：从脚步材质切换、移动速度 RTPC，到战斗反馈、状态音乐与空间音频。</p>
+            <div class="project-tags"><span>Wwise</span><span>Unity</span><span>Sound Design</span><span>Implementation</span></div>
+            <span class="project-arrow">查看项目拆解 <b>↗</b></span>
+          </div>
         </a>
-        <a class="contact-item reveal" href="tel:17714594033">
-          <span class="ci-icon">📱</span><div><strong>电话</strong><p>17714594033</p></div>
-        </a>
-        
+
+        <div class="works-grid editorial-grid">
+          <a class="work-card" href="works/rose.html">
+            <div class="work-thumb cover-editorial cover-rose"><span class="work-number">02</span><div class="cover-caption"><span>GAME MUSIC / EASTERN FANTASY</span><strong>CELESTIAL<br />ROSE</strong><i>国风游戏音乐 · 作曲与声音设计</i></div><span class="cover-corner">XR / 2025</span></div>
+            <div class="work-body"><div class="work-meta"><span>GAME MUSIC</span><span>COMPOSITION</span></div><h3>Pilgrimage of the Celestial Rose</h3><p>国风游戏音乐 · 作曲与声音设计</p><span class="card-more">查看作品 ↗</span></div>
+          </a>
+          <a class="work-card" href="works/panghuang.html">
+            <div class="work-thumb cover-editorial cover-panghuang"><span class="work-number">03</span><span class="award-badge-inline">AWARD / 02</span><div class="cover-caption"><span>FILM SCORE / HYBRID ORCHESTRAL</span><strong>彷徨<br />之刃</strong><i>ORIGINAL SCORE · 2025</i></div><span class="cover-corner">XR / 2025</span></div>
+            <div class="work-body"><div class="work-meta"><span>FILM SCORING</span><span>HYBRID ORCHESTRAL</span></div><h3>彷徨之刃 · Film Scoring</h3><p>混合管弦乐与电子音乐 · 擂闪配乐大赛第二名</p><span class="card-more">查看作品 ↗</span></div>
+          </a>
+          <a class="work-card" href="works/hand-in-hand.html">
+            <div class="work-thumb cover-editorial cover-hand"><span class="work-number">04</span><div class="cover-caption"><span>FILM SOUND / FOLEY & SCORE</span><strong>HAND<br />IN HAND</strong><i>TEAM SOUND WORKFLOW</i></div><span class="cover-corner">XR / 2025</span></div>
+            <div class="work-body"><div class="work-meta"><span>FILM SOUND</span><span>FOLEY</span></div><h3>Hand in Hand</h3><p>影视配乐与拟音设计 · 团队项目</p><span class="card-more">查看作品 ↗</span></div>
+          </a>
+          <a class="work-card" href="works/poulette.html">
+            <div class="work-thumb cover-editorial cover-poulette"><span class="work-number">05</span><div class="cover-caption"><span>ANIMATION / ORIGINAL SCORE</span><strong>POULETTE’S<br />CHAIR</strong><i>ANIMATED STORY · MUSIC</i></div><span class="cover-corner">XR / 2025</span></div>
+            <div class="work-body"><div class="work-meta"><span>ANIMATION</span><span>SCORING</span></div><h3>Poulette's Chair</h3><p>动画配乐 · 温暖与治愈的声音叙事</p><span class="card-more">查看作品 ↗</span></div>
+          </a>
+          <a class="work-card" href="works/mario-trailer.html">
+            <div class="work-thumb cover-editorial cover-mario"><span class="work-number">06</span><div class="cover-caption"><span>GAME TRAILER / ORCHESTRAL</span><strong>MARIO<br />TRAILER</strong><i>ORIGINAL TRAILER SCORE</i></div><span class="cover-corner">XR / 2024</span></div>
+            <div class="work-body"><div class="work-meta"><span>TRAILER SCORING</span><span>GAME</span></div><h3>Mario Trailer</h3><p>游戏预告片配乐 · 管弦乐混合风格</p><span class="card-more">查看作品 ↗</span></div>
+          </a>
+          <a class="work-card" href="works/batman-trailer.html">
+            <div class="work-thumb cover-editorial cover-batman"><span class="work-number">07</span><div class="cover-caption"><span>FILM TRAILER / DARK ORCHESTRAL</span><strong>BATMAN<br />TRAILER</strong><i>ORIGINAL TRAILER SCORE</i></div><span class="cover-corner">XR / 2024</span></div>
+            <div class="work-body"><div class="work-meta"><span>TRAILER SCORING</span><span>FILM</span></div><h3>Batman Trailer</h3><p>电影预告片配乐 · 暗黑史诗风格</p><span class="card-more">查看作品 ↗</span></div>
+          </a>
+        </div>
       </div>
-      <div class="contact-cta reveal">
-        
+    </section>
+
+    <section class="capabilities-section" id="capabilities">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div><p class="section-tag">02 / CAPABILITIES</p><h2 class="section-title">从声音创意<br />到<span>技术落地。</span></h2></div>
+          <p class="section-aside">综合游戏音频不只是制作声音，也包括理解交互逻辑，并让声音在正确的时机、空间与状态中发生。</p>
+        </div>
+        <div class="capability-list">
+          <article class="capability-row"><span class="cap-number">01</span><div><h3>Game Audio Implementation</h3><p>Wwise · Unity · Events · RTPC · Switch / State · Spatial Audio</p></div><span class="cap-symbol">↗</span></article>
+          <article class="capability-row"><span class="cap-number">02</span><div><h3>Sound Design</h3><p>Foley · SFX Editing · Layering · Synthesis · Interactive Feedback</p></div><span class="cap-symbol">↗</span></article>
+          <article class="capability-row"><span class="cap-number">03</span><div><h3>Music & Composition</h3><p>Composition · Orchestration · Hybrid Orchestral · Electronic Music</p></div><span class="cap-symbol">↗</span></article>
+          <article class="capability-row"><span class="cap-number">04</span><div><h3>Audio Production</h3><p>Logic Pro · Cubase · MIDI Mock-up · Editing · Mixing</p></div><span class="cap-symbol">↗</span></article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-layout">
+        <div class="about-heading"><p class="section-tag">03 / ABOUT</p><h2 class="section-title">A musician's ear.<br /><em>A designer's mind.</em></h2><div class="about-index">XINYUN REN<br />AUDIO GENERALIST</div></div>
+        <div class="about-content">
+          <p class="about-lead">我关注声音如何影响玩家对世界的感知——一次脚步、一段环境氛围、一次命中反馈，都可以成为体验的一部分。</p>
+          <p>我拥有音乐创作与制作背景，毕业于南京师范大学音乐学专业，目前在英国爱丁堡大学攻读 MMus Composition。近年逐步将创作实践延伸到游戏音频，学习并实践 Wwise 与 Unity 的音频集成，尝试把声音设计、音乐表达与交互系统连接起来。</p>
+          <div class="about-facts">
+            <div><span>EDUCATION</span><strong>University of Edinburgh</strong><small>MMus Composition · 2025—2027</small></div>
+            <div><span>BA</span><strong>Nanjing Normal University</strong><small>Musicology · 2019—2023</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experience">
+      <div class="container experience-layout">
+        <div><p class="section-tag">04 / EXPERIENCE</p><h2 class="section-title">Selected<br /><em>experience.</em></h2></div>
+        <div class="experience-list">
+          <article><time>2026.10 — PRESENT</time><div><h3>猿力科技 · 音效实习生</h3><p>参与课程视频与互动小游戏音效制作、配音监棚及 AI 音频工作流探索。</p></div></article>
+          <article><time>2025.09 — 2027.02</time><div><h3>University of Edinburgh</h3><p>MMus Composition · Film Scoring、管弦乐写作、电子音乐与声音制作。</p></div></article>
+          <article><time>2023.02 — 2024.04</time><div><h3>北京小冰红棉科技 · 音乐分析实习生</h3><p>参与 AI 音乐数据分析、行业调研、需求收集与产品迭代。</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="section-tag">05 / CONTACT</p>
+        <h2>Let's make<br /><em>something resonate.</em></h2>
+        <div class="contact-bottom"><p>如果你正在寻找能够连接声音创意与技术实现的音频设计伙伴，欢迎联系。</p><a href="mailto:careen617@gmail.com">CAREEN617@GMAIL.COM <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <p>© 2026 任馨芸 Xinyun Ren · 以音符与声音书写故事</p>
-      <div class="socials">
-        <a href="mailto:careen617@gmail.com">Email</a>
-        
-        <a href="tel:17714594033">电话</a>
-      </div>
-    </div>
+    <div class="container footer-inner"><span>© 2026 XINYUN REN</span><span>AUDIO GENERALIST / GAME AUDIO · SOUND · MUSIC</span><a href="#hero">BACK TO TOP ↑</a></div>
   </footer>
 
   <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>

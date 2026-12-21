@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Audio Implementation · Xinyun Ren</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="work-page game-audio-page">
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">XR<span class="logo-mark">/</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html#works">作品 SELECTED WORK</a>
+        <a href="../index.html#capabilities">能力 CAPABILITIES</a>
+        <a href="../index.html#about">关于 ABOUT</a>
+        <a href="../index.html#contact" class="nav-contact">联系 CONTACT ↗</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="打开菜单"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="ga-hero">
+      <div class="container">
+        <a class="ga-back" href="../index.html#works">← BACK TO SELECTED WORK</a>
+        <div class="ga-kicker"><span>CASE STUDY / 01</span><span>PERSONAL IMPLEMENTATION PROJECT</span></div>
+        <h1>Interactive<br /><em>Audio</em> Implementation<span>.</span></h1>
+        <p class="ga-lede">把声音设计放进可交互的游戏世界：使用 Wwise 与 Unity 构建一套涵盖角色动作、环境材质、战斗反馈与状态音乐的音频原型。</p>
+        <div class="ga-hero-meta"><span>Wwise 2024.1</span><span>Unity</span><span>Fantasy RPG Prototype</span><span>Ongoing Study</span></div>
+      </div>
+      <div class="ga-hero-art" aria-hidden="true"><div class="ga-art-grid"></div><div class="ga-art-ring"></div><div class="ga-art-wave"></div><b>PLAY<br />WITH<br />SOUND<span>_</span></b><small>INTERACTIVE AUDIO / XR</small></div>
+    </section>
+
+    <section class="ga-overview">
+      <div class="container ga-overview-grid">
+        <p class="section-tag">01 / PROJECT OVERVIEW</p>
+        <div><h2>不只是播放音效，<br /><em>而是设计声音行为。</em></h2><p>这个个人实践项目以奇幻 RPG 场景为基础，重点验证音频事件如何响应玩家动作、地面材质、角色状态与空间位置。工作覆盖 Wwise 工程组织、事件与参数设计，以及 Unity 侧的触发和联调。</p></div>
+      </div>
+    </section>
+
+    <section class="ga-systems">
+      <div class="container">
+        <div class="ga-section-head"><p class="section-tag">02 / AUDIO SYSTEMS</p><h2>Four layers<br />of interaction.</h2></div>
+        <div class="ga-system-list">
+          <article><span>01</span><div><h3>Footsteps & Surface Switching</h3><p>通过 Switch Group <b>Ground_Type</b> 管理 Grass、Stone、Wood、Water 等地面类型，让同一个脚步事件根据角色所在材质切换声音表现。</p><small>Wwise Switch · Unity Material / Input Mapping · Animation Event</small></div></article>
+          <article><span>02</span><div><h3>Movement-driven Audio</h3><p>使用 Game Parameter <b>Player_Speed</b> 接收角色移动速度，并将游戏内的运动状态映射到 Wwise RTPC，建立动作与声音变化之间的联系。</p><small>RTPC · Player Movement Controller</small></div></article>
+          <article><span>03</span><div><h3>Combat Feedback</h3><p>围绕攻击、命中与受击反馈组织独立音频事件，并与角色动画触发点配合，让声音跟随动作发生，而不是仅依赖按键瞬间播放。</p><small>Events · Animation Events · Character State</small></div></article>
+          <article><span>04</span><div><h3>Music States & Spatial Audio</h3><p>通过 Exploration / Combat 状态切换探索与战斗音乐，并测试空间发声对象的位置变化与 3D 衰减表现。</p><small>State · Music Transition · Spatial Audio Emitter</small></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ga-architecture">
+      <div class="container">
+        <p class="section-tag">03 / IMPLEMENTATION FLOW</p>
+        <h2>From authoring<br />to runtime.</h2>
+        <div class="ga-flow">
+          <div><span>01 / AUTHORING</span><b>Wwise</b><p>Events · Switches · States · RTPC · SoundBanks</p></div>
+          <i>→</i>
+          <div><span>02 / INTEGRATION</span><b>Unity</b><p>GameObjects · Scripts · Animation Events</p></div>
+          <i>→</i>
+          <div><span>03 / VALIDATION</span><b>Playtest</b><p>Trigger checks · State changes · Spatial listening</p></div>
+        </div>
+        <p class="ga-note">当前项目为持续完善中的个人技术实践原型，重点展示音频系统设计与引擎集成过程，并非已发布商业游戏。</p>
+      </div>
+    </section>
+
+    <section class="ga-reflection">
+      <div class="container ga-reflection-grid">
+        <p class="section-tag">04 / WHAT I LEARNED</p>
+        <div><h2>Designing for<br /><em>the moment.</em></h2><p>在实现过程中，我逐渐把关注点从“音效是否好听”扩展到“它是否在正确的时机、以正确的状态和空间关系出现”。这也让我更清楚地理解，游戏音频设计需要同时考虑声音素材、交互逻辑与引擎运行时行为。</p><p>下一阶段将继续完善场景表现、录制完整演示，并补充更清晰的系统测试与作品展示材料。</p><a href="mailto:careen617@gmail.com" class="ga-contact-link">DISCUSS THE PROJECT ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><span>© 2026 XINYUN REN</span><span>INTERACTIVE AUDIO IMPLEMENTATION</span><a href="../index.html#works">ALL WORKS ↗</a></div></footer>
+  <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <script src="../script.js"></script>
+</body>
+</html>
