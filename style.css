@@ -1531,3 +1531,108 @@ body {
 .editorial-grid .work-card:hover .cover-poulette::before { transform: translate(-4px,-3px); }
 .editorial-grid .work-card:hover .cover-mario::before { transform: translate(-4px,-3px) rotate(12deg); }
 .editorial-grid .work-card:hover .cover-batman::before { transform: translate(-4px,-3px) skewY(-18deg); }
+
+
+/* COVER ART DIRECTION — vivid, distinct hues; quiet, legible type zone */
+.editorial-grid .work-thumb.cover-editorial {
+  --cover-accent: #3548d4;
+  background: #e8e1d5;
+  overflow: hidden;
+}
+.editorial-grid .cover-editorial::before {
+  width: 34%;
+  height: 54%;
+  right: 11%;
+  top: 18%;
+  border: 0;
+  border-radius: 48% 48% 8% 8%;
+  background: var(--cover-accent);
+  box-shadow: none;
+  opacity: 1;
+  transform: rotate(-8deg);
+  transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+/* Keep the left/lower title area quiet and high-contrast */
+.editorial-grid .cover-caption {
+  left: 9%;
+  right: 34%;
+  bottom: 12%;
+  z-index: 3;
+}
+.editorial-grid .cover-caption strong {
+  color: #242320;
+  text-shadow: none;
+}
+.editorial-grid .cover-caption > span,
+.editorial-grid .cover-caption i,
+.editorial-grid .cover-corner {
+  color: #55534d;
+  text-shadow: none;
+}
+.editorial-grid .cover-caption::before {
+  width: 30px;
+  height: 4px;
+  background: var(--cover-accent);
+}
+.editorial-grid .cover-editorial .work-number {
+  background: transparent;
+  color: #242320;
+  border: 1px solid rgba(36,35,32,.35);
+}
+.editorial-grid .cover-editorial .award-badge-inline {
+  background: #242320;
+  color: #fffaf2;
+}
+/* Consistent vividness, but hue-specific brightness tuned for comfortable contrast */
+.editorial-grid .work-thumb.cover-rose { --cover-accent: #d94b3b; background: #eee5d9; }
+.editorial-grid .work-thumb.cover-panghuang { --cover-accent: #3548d4; background: #e7e7ef; }
+.editorial-grid .work-thumb.cover-hand { --cover-accent: #087f73; background: #e3eae5; }
+.editorial-grid .work-thumb.cover-poulette { --cover-accent: #b87908; background: #eee7d9; }
+.editorial-grid .work-thumb.cover-mario { --cover-accent: #d6532f; background: #f0e5d6; }
+.editorial-grid .work-thumb.cover-batman { --cover-accent: #704cc8; background: #e5e4e9; }
+/* Distinct silhouettes — less mass, more deliberate composition */
+.editorial-grid .work-thumb.cover-rose::before {
+  width: 35%; height: 49%; top: 20%; right: 12%;
+  border-radius: 50%;
+  transform: rotate(-12deg) scaleX(.88);
+}
+.editorial-grid .work-thumb.cover-panghuang::before {
+  width: 31%; height: 45%; top: 21%; right: 13%;
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+.editorial-grid .work-thumb.cover-hand::before {
+  width: 27%; height: 53%; top: 19%; right: 15%;
+  border-radius: 2px;
+  transform: skewY(-13deg);
+}
+.editorial-grid .work-thumb.cover-poulette::before {
+  width: 35%; height: 35%; top: 27%; right: 13%;
+  border-radius: 50%;
+  transform: none;
+}
+.editorial-grid .work-thumb.cover-mario::before {
+  width: 25%; height: 53%; top: 19%; right: 15%;
+  border-radius: 2px;
+  transform: rotate(12deg);
+}
+.editorial-grid .work-thumb.cover-batman::before {
+  width: 35%; height: 39%; top: 25%; right: 12%;
+  border-radius: 2px;
+  transform: skewY(-18deg);
+}
+/* Fine outline gives the vivid shape a designed, editorial finish */
+.editorial-grid .work-thumb.cover-editorial::after {
+  inset: 13px;
+  border: 1px solid rgba(36,35,32,.22);
+}
+.editorial-grid .work-card:hover .cover-rose::before { transform: rotate(-12deg) scale(.94,1.04); }
+.editorial-grid .work-card:hover .cover-panghuang::before { transform: rotate(45deg) translate(-3px,-3px); }
+.editorial-grid .work-card:hover .cover-hand::before { transform: skewY(-13deg) translate(-3px,-2px); }
+.editorial-grid .work-card:hover .cover-poulette::before { transform: translate(-3px,-3px) scale(1.04); }
+.editorial-grid .work-card:hover .cover-mario::before { transform: rotate(12deg) translate(-3px,-3px); }
+.editorial-grid .work-card:hover .cover-batman::before { transform: skewY(-18deg) translate(-3px,-2px); }
+@media (max-width: 700px) {
+  .editorial-grid .cover-caption { right: 30%; }
+  .editorial-grid .cover-caption strong { font-size: clamp(1.8rem, 8vw, 2.8rem); }
+}
