@@ -1383,3 +1383,12 @@ body {
   .editorial-grid .cover-editorial::before { width: 34%; height: 43%; }
   .editorial-grid .cover-caption::before { width: 24px; height: 3px; }
 }
+
+
+/* FIX: give each cover's accent token enough selector specificity */
+.editorial-grid .work-thumb.cover-rose { --cover-accent: #e6533c; }
+.editorial-grid .work-thumb.cover-panghuang { --cover-accent: #4655df; }
+.editorial-grid .work-thumb.cover-hand { --cover-accent: #008f83; }
+.editorial-grid .work-thumb.cover-poulette { --cover-accent: #e59a19; }
+.editorial-grid .work-thumb.cover-mario { --cover-accent: #ed5638; }
+.editorial-grid .work-thumb.cover-batman { --cover-accent: #7658d6; }
