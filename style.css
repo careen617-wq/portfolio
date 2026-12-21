@@ -1009,3 +1009,100 @@ body {
 @media (max-width: 700px) {
   .nav-links { background: var(--bg); }
 }
+
+
+/* SELECTED WORK — one consistent cover language across the portfolio */
+.editorial-grid .work-card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+  transform: none;
+}
+.editorial-grid .work-card:hover {
+  transform: none;
+  border-color: var(--accent);
+  box-shadow: none;
+}
+.editorial-grid .work-thumb {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  isolation: isolate;
+  background: #242320;
+}
+.editorial-grid .work-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(.82) contrast(1.04);
+  transform: scale(1.001);
+  transition: transform .65s cubic-bezier(.2,.7,.2,1), filter .45s ease;
+}
+.editorial-grid .work-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(24,25,35,.18), transparent 38%, rgba(24,25,35,.12));
+  mix-blend-mode: multiply;
+}
+.editorial-grid .work-card:hover .work-thumb img {
+  transform: scale(1.035);
+  filter: saturate(.98) contrast(1.04);
+}
+.editorial-grid .work-number {
+  top: 12px;
+  left: 12px;
+  min-width: 34px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  background: var(--accent);
+  color: #fffaf2;
+  text-shadow: none;
+  font-size: .62rem;
+  letter-spacing: .08em;
+}
+.editorial-grid .award-badge-inline {
+  top: 12px;
+  right: 12px;
+  padding: 7px 9px;
+  background: var(--accent-2);
+  color: #fffaf2;
+  font-size: .55rem;
+  letter-spacing: .08em;
+}
+.editorial-grid .work-body {
+  padding: 17px 0 24px;
+}
+.editorial-grid .work-meta {
+  color: var(--text-dim);
+  font-size: .56rem;
+  letter-spacing: .11em;
+}
+.editorial-grid .work-body h3 {
+  margin: 11px 0 7px;
+  min-height: 2.3em;
+  font-size: clamp(1.2rem, 1.7vw, 1.55rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+.editorial-grid .work-body p {
+  min-height: 2.8em;
+  margin-bottom: 14px;
+  line-height: 1.75;
+}
+.editorial-grid .card-more {
+  border-bottom-color: var(--accent-2);
+}
+@media (max-width: 700px) {
+  .editorial-grid .work-thumb { aspect-ratio: 5 / 4; }
+  .editorial-grid .work-body h3,
+  .editorial-grid .work-body p { min-height: 0; }
+}
