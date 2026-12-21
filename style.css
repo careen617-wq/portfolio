@@ -1401,3 +1401,133 @@ body {
 .editorial-grid .work-card:hover .cover-editorial::before {
   opacity: .86;
 }
+
+
+/* REFINED COVER SYSTEM — full-strength color, sharper art direction */
+.editorial-grid .work-thumb.cover-editorial {
+  --cover-accent: #3548d4;
+  background: #e8e1d5;
+  color: #242320;
+}
+.editorial-grid .cover-editorial::before {
+  width: 38%;
+  height: 60%;
+  right: 9%;
+  top: 18%;
+  transform: rotate(-8deg);
+  border: 0;
+  border-radius: 48% 48% 8% 8%;
+  background: var(--cover-accent);
+  opacity: 1;
+  box-shadow: 10px 10px 0 var(--cover-accent);
+  transition: transform .55s cubic-bezier(.2,.7,.2,1);
+}
+.editorial-grid .cover-editorial::after {
+  inset: 13px;
+  border: 1px solid rgba(36,35,32,.28);
+}
+.editorial-grid .cover-caption {
+  bottom: 13%;
+  gap: 10px;
+}
+.editorial-grid .cover-caption::before {
+  width: 34px;
+  height: 4px;
+  margin-bottom: 3px;
+  background: var(--cover-accent);
+}
+.editorial-grid .cover-caption > span {
+  color: #55534d;
+  font-size: .54rem;
+  letter-spacing: .16em;
+}
+.editorial-grid .cover-caption strong {
+  font-size: clamp(2rem, 4.1vw, 3.7rem);
+  letter-spacing: -.075em;
+  line-height: .88;
+}
+.editorial-grid .cover-caption i {
+  color: #55534d;
+  font-size: .57rem;
+  letter-spacing: .09em;
+}
+.editorial-grid .cover-corner {
+  right: 9%;
+  bottom: 9%;
+  color: #55534d;
+  font-size: .48rem;
+  letter-spacing: .14em;
+}
+.editorial-grid .cover-editorial .work-number {
+  top: 9%;
+  left: 9%;
+  min-width: 27px;
+  height: 27px;
+  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cover-accent);
+  color: #fffaf2;
+  font-size: .58rem;
+  letter-spacing: .04em;
+}
+.editorial-grid .cover-editorial .award-badge-inline {
+  top: 9%;
+  right: 9%;
+  padding: 6px 8px;
+  background: #242320;
+  color: #fffaf2;
+  font-size: .5rem;
+  letter-spacing: .1em;
+}
+.editorial-grid .cover-rose { --cover-accent: #e6533c; background: #eee5d9; }
+.editorial-grid .cover-rose::before {
+  width: 39%; height: 57%; top: 19%; right: 9%;
+  border-radius: 52% 48% 44% 56%;
+  transform: rotate(-22deg);
+}
+.editorial-grid .cover-panghuang { --cover-accent: #3548d4; background: #e7e7ef; }
+.editorial-grid .cover-panghuang::before {
+  width: 34%; height: 50%; top: 22%; right: 12%;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  box-shadow: 9px 9px 0 var(--cover-accent);
+}
+.editorial-grid .cover-hand { --cover-accent: #008f83; background: #e3eae5; }
+.editorial-grid .cover-hand::before {
+  width: 31%; height: 59%; top: 19%; right: 13%;
+  border-radius: 2px;
+  transform: skewY(-12deg);
+  box-shadow: 10px 10px 0 var(--cover-accent);
+}
+.editorial-grid .cover-poulette { --cover-accent: #e59a19; background: #eee7d9; }
+.editorial-grid .cover-poulette::before {
+  width: 37%; height: 37%; top: 28%; right: 12%;
+  border-radius: 50%;
+  transform: none;
+  box-shadow: 12px 12px 0 var(--cover-accent);
+}
+.editorial-grid .cover-mario { --cover-accent: #ed5638; background: #f0e5d6; }
+.editorial-grid .cover-mario::before {
+  width: 29%; height: 56%; top: 20%; right: 13%;
+  border-radius: 2px;
+  transform: rotate(12deg);
+  box-shadow: 10px 10px 0 var(--cover-accent);
+}
+.editorial-grid .cover-batman { --cover-accent: #7658d6; background: #e5e4e9; }
+.editorial-grid .cover-batman::before {
+  width: 40%; height: 43%; top: 25%; right: 10%;
+  border-radius: 2px;
+  transform: skewY(-18deg);
+  box-shadow: 10px 10px 0 var(--cover-accent);
+}
+.editorial-grid .work-card:hover .cover-editorial::before {
+  opacity: 1;
+  transform: translate(-4px,-3px) rotate(-8deg);
+}
+.editorial-grid .work-card:hover .cover-panghuang::before { transform: translate(-4px,-3px) rotate(45deg); }
+.editorial-grid .work-card:hover .cover-hand::before { transform: translate(-4px,-3px) skewY(-12deg); }
+.editorial-grid .work-card:hover .cover-poulette::before { transform: translate(-4px,-3px); }
+.editorial-grid .work-card:hover .cover-mario::before { transform: translate(-4px,-3px) rotate(12deg); }
+.editorial-grid .work-card:hover .cover-batman::before { transform: translate(-4px,-3px) skewY(-18deg); }
